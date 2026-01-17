@@ -1,0 +1,162 @@
+*{
+font-family: cursive;
+color: rgb(255, 255, 255);
+font-weight: bold;
+background-color: black;
+}
+
+.logo img{
+    border: none;
+    border-radius: 50px;
+}
+
+
+
+
+.starting{
+    display: flex;
+    justify-content: space-between;
+}
+.home{
+    display: flex;
+}
+.home li{
+padding-right: 20px;
+list-style: none;
+margin-top: 25px;
+font-size: 20px;
+text-align: center;
+font-weight: bold;
+}
+
+.button{
+    margin-top: 30px;
+}
+.button button{
+    border-radius: 25px;
+font-size: 15px;
+font-weight: bold;
+
+}
+.heading{
+    display: flex;
+    font-size: 25px;
+    justify-content: space-evenly;
+}
+.second h3{
+    margin-left: 50px;
+    font-size: 30px;
+}
+.IMG1{
+justify-content: center;
+margin-left: 350px;
+border-radius: 100px;
+}
+.IMG2{
+    border-radius: 100px;
+
+
+}
+.one{
+    text-align: center;
+}
+.two{
+       text-align: center;
+ font-size: 25px;
+}
+
+
+.points{
+    text-align: center;
+}
+
+
+
+.fa-twitter{
+    color: rgb(204, 150, 32);
+}
+.fa-google{
+    color: rgb(197, 241, 0);
+}
+
+.fa-youtube{
+    color: rgb(151, 11, 58);
+}
+
+.fa-instagram{
+    color: rgb(218, 35, 66);
+}
+.fa-facebook{
+    color: rgb(5, 8, 189);
+}
+.fa-linkedin{
+    color: rgb(0, 63, 146);
+}
+
+.footer{
+    display: flex;
+    justify-content: space-between;
+}
+.firstchild{
+        flex-direction: column;
+
+}
+
+.head{
+    text-align: center;
+}
+.img{
+    text-align: center;
+    border-radius: 100px;
+    margin-left: 750px;
+}
+
+.paragraph{
+    font-size: 20px;
+}
+
+.img1{
+        margin-left: 640px;
+width: 400px;
+justify-content: center;
+}
+.services{
+    text-align: center;
+    margin-top: 0px;
+}
+
+.services1{
+    text-align: center;
+}
+.instructor{
+    margin-left: 720px;
+
+}
+.inat{
+    text-align: center;
+}
+.pa{
+    text-align: center;
+     font-size: 20px;
+}
+.pp{
+      font-size: 20px;
+  
+}
+.aa{
+
+    margin-left: 720px;
+
+
+
+}
+.ff{
+    text-align: center;
+}
+.onetwo{
+    text-align: center;
+    
+}
+.b{
+    border-radius: 25px;
+}
